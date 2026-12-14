@@ -421,6 +421,36 @@ html.pwg-unlocked #pw-gate{display:none}
 @media (prefers-reduced-motion:reduce){}
 </style>
 <audio id="rahaset" src="/assets/ra-haset.mp3" loop preload="none"></audio>
+<style>
+#eevol{position:fixed;right:18px;bottom:18px;z-index:99990;display:flex;align-items:center;gap:10px;padding:6px;border-radius:999px;background:rgba(16,17,19,.82);border:1px solid rgba(214,190,150,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#eevol button{width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:#D6BE96;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+#eevol button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#eevol input{width:0;opacity:0;transition:width .2s,opacity .2s,margin .2s;accent-color:#D6BE96;margin:0}
+#eevol:hover input,#eevol:focus-within input,#eevol.open input{width:96px;opacity:1;margin-right:10px}
+@media (max-width:760px){#eevol{right:12px;bottom:12px}}
+@media print{#eevol{display:none}}
+</style>
+<div id="eevol" role="group" aria-label="Music volume"><button type="button" id="eevolBtn" aria-label="Mute music" title="Mute music"></button><input type="range" id="eevolRange" min="0" max="1" step="0.05" aria-label="Music volume"></div>
+<script>
+(function(){
+  var a=document.getElementById("rahaset"),b=document.getElementById("eevolBtn"),r=document.getElementById("eevolRange"),box=document.getElementById("eevol");
+  if(!a||!b||!r)return;
+  var ON='<svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+  var OFF='<svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l5 6M22 9l-5 6"/></svg>';
+  function get(k,d){try{var v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}}
+  function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  a.volume=parseFloat(get("ee_vol","0.6"));a.muted=get("ee_muted","0")==="1";r.value=a.muted?0:a.volume;
+  function paint(){var m=a.muted||a.volume===0;b.innerHTML=m?OFF:ON;var l=m?"Play music":"Mute music";b.setAttribute("aria-label",l);b.title=l}
+  b.onclick=function(){
+    if(a.muted||a.volume===0){a.muted=false;if(a.volume===0)a.volume=0.6;r.value=a.volume;var p=a.play();if(p&&p.catch)p.catch(function(){})}
+    else{a.muted=true;r.value=0}
+    put("ee_muted",a.muted?"1":"0");put("ee_vol",String(a.volume));paint();
+    if(matchMedia("(hover:none)").matches)box.classList.toggle("open");
+  };
+  r.oninput=function(){var v=parseFloat(r.value);a.volume=v;a.muted=v===0;if(v>0&&a.paused){var p=a.play();if(p&&p.catch)p.catch(function(){})}put("ee_vol",String(v||a.volume));put("ee_muted",a.muted?"1":"0");paint()};
+  paint();
+})();
+</script>
 <div id="pw-gate"><div class="pwg-card">
   <div class="pwg-powered">Presented By</div>
   <img class="pwg-logo" src="/assets/imxp-logo-presented.png" alt="IMXP">

@@ -391,7 +391,7 @@ th{font-family:var(--label);font-weight:400!important;letter-spacing:.14em;text-
 .tc-brand .coverlab{margin-top:18px}
 .tc-cap{position:absolute;right:12%;bottom:2.2%;font-family:"Tenor Sans","Helvetica Neue",Arial,sans-serif;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:rgba(232,226,214,.45)}
 @media (max-width:760px){.tc-fig{width:100%}.tc-brand{bottom:6%}.tc-cap{right:8%}}
-</style></head><body><style id="ee-gate-fx-css">
+</style><style>.subnav{display:flex;flex-wrap:wrap;gap:6px 26px;width:100%;justify-content:center;border-top:1px solid rgba(232,226,214,.14);padding-top:10px}.subnav:empty{display:none}.subnav button{background:none;border:0;border-bottom:2px solid transparent;color:#B9B1A2;font-family:var(--label);font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:4px 1px;cursor:pointer}.subnav button:hover{color:#E8E2D6}.subnav button[aria-pressed="true"]{color:#E8E2D6;border-bottom-color:#D6BE96}@media print{.subnav{display:none}}</style></head><body><style id="ee-gate-fx-css">
 #pw-gate{position:fixed;inset:0;z-index:999999;display:flex;align-items:center;justify-content:center;background:#101113;padding:24px}
 html.pwg-unlocked #pw-gate{display:none}
 #pw-gate .pwg-card{width:440px;max-width:100%;background:transparent;border:1px solid rgba(232,226,214,.22);padding:52px 40px;text-align:center;position:relative;font-family:"EB Garamond",Georgia,serif;color:#E8E2D6}
@@ -564,7 +564,7 @@ html.pwg-unlocked #pw-gate{display:none}
   });
 })();
 </script>
-<div class="top"><div class="topbrand"><img class="topwm" src="/assets/v3/485905432b1f.png" alt="Egypt Eclipse"><span class="toplab">Project dossier</span></div><div class="nav" role="tablist">  <button data-p="0" data-slug="overview" aria-pressed="true">Overview</button><button data-p="1" data-slug="journey" aria-pressed="false">Journey</button><button data-p="2" data-slug="stays" aria-pressed="false">Stays</button><button data-p="3" data-slug="lineup" aria-pressed="false">Lineup</button><button data-p="4" data-slug="marketing" aria-pressed="false">Marketing</button><button data-p="5" data-slug="partnerships" aria-pressed="false">Partnerships</button><button data-p="6" data-slug="team" aria-pressed="false">Team</button><a href="/onboard/" style="font-family:var(--label);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#E8E2D6;border:1px solid rgba(232,226,214,.28);padding:8px 13px;text-decoration:none;display:inline-flex;align-items:center">Who&#8217;s on board &#8599;</a></div></div>
+<div class="top"><div class="topbrand"><img class="topwm" src="/assets/v3/485905432b1f.png" alt="Egypt Eclipse"><span class="toplab">Project dossier</span></div><div class="nav" role="tablist">  <button data-p="0" data-slug="overview" aria-pressed="true">Overview</button><button data-p="1" data-slug="journey" aria-pressed="false">Journey</button><button data-p="2" data-slug="stays" aria-pressed="false">Stays</button><button data-p="3" data-slug="lineup" aria-pressed="false">Lineup</button><button data-p="4" data-slug="marketing" aria-pressed="false">Marketing</button><button data-p="5" data-slug="partnerships" aria-pressed="false">Partnerships</button><button data-p="6" data-slug="team" aria-pressed="false">Team</button><a href="/onboard/" style="font-family:var(--label);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#E8E2D6;border:1px solid rgba(232,226,214,.28);padding:8px 13px;text-decoration:none;display:inline-flex;align-items:center">Who&#8217;s on board &#8599;</a></div><div class="subnav" id="subnav" role="tablist" aria-label="Sections"></div></div>
 <!-- PAGE 1 -->
 <section id="overview" class="panel">
  <div class="tcover" style="--th:url(/assets/v3/99e5483d5878.jpg)"><div class="tc-bg" aria-hidden="true"></div><div class="tc-fig" role="img" aria-label="Concept image: the eclipsed Sun seen through a dark temple doorway onto a colonnade at dusk"><div class="tc-img"></div><div class="tc-shade"></div><div class="tc-brand"><img class="coverwm" src="/assets/v3/485905432b1f.png" alt="Egypt Eclipse"><div class="coverlab">Project dossier</div></div></div></div>
@@ -1570,21 +1570,26 @@ document.getElementById(&quot;btnCopy&quot;).onclick=async()=&gt;{const b=docume
  </section>
 
 <script>
-const groups={"overview": ["overview", "key", "timeline"], "journey": ["itinerary", "experience", "program"], "stays": ["pathways", "inventory"], "lineup": ["lineup"], "marketing": ["marketing", "content", "brand"], "partnerships": ["partnerships"], "team": ["team"]},alias={"key": "overview", "timeline": "overview", "itinerary": "journey", "experience": "journey", "program": "journey", "pathways": "stays", "inventory": "stays", "content": "marketing", "brand": "marketing"},slugs=Object.keys(groups),btns=slugs.map(s=>document.querySelector('.nav button[data-slug="'+s+'"]'));
+const groups={"overview": [["overview", "Overview"], ["key", "Key"], ["timeline", "Timeline"]], "journey": [["itinerary", "Itinerary"], ["experience", "Experience"], ["program", "Program"]], "stays": [["pathways", "Stays"], ["inventory", "Inventory"]], "lineup": [["lineup", "Lineup"]], "marketing": [["marketing", "Email"], ["content", "Content"], ["brand", "Brand"]], "partnerships": [["partnerships", "Partnerships"]], "team": [["team", "Team"]]},slugs=Object.keys(groups),btns=slugs.map(s=>document.querySelector('.nav button[data-slug="'+s+'"]')),sub=document.getElementById('subnav');
 const usePath=/(^|\.)egypt-eclipse\.com$/.test(location.hostname);
 function slugFromURL(){let s=(location.hash||'').replace('#','').toLowerCase();if(!s&&usePath){s=location.pathname.replace(/^\/+|\/+$/g,'').split('/')[0].toLowerCase();}return s;}
-function resolve(s){if(slugs.indexOf(s)>=0)return [slugs.indexOf(s),null];if(alias[s])return [slugs.indexOf(alias[s]),s];return [-1,null];}
-function urlFor(i){return usePath?'/'+(i?slugs[i]:''):'#'+slugs[i];}
-function show(i,push,anchor){slugs.forEach((g,j)=>groups[g].forEach(id=>{const el=document.getElementById(id);if(el)el.classList.toggle('on',j===i);}));btns.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
- try{history[push?'pushState':'replaceState']({i},'',urlFor(i));}catch(e){}
- try{localStorage.setItem('ee-dossier-slug',slugs[i])}catch(e){}
- document.title=(i?btns[i].textContent+' · ':'')+'Egypt Eclipse Project Dossier';
- const t=anchor&&document.getElementById(anchor);if(t){setTimeout(()=>t.scrollIntoView({block:'start'}),30);}else window.scrollTo({top:0});}
-btns.forEach(b=>b.addEventListener('click',()=>show(+b.dataset.p,true)));
-window.addEventListener('popstate',()=>{const [k,a]=resolve(slugFromURL());show(k<0?0:k,false,a);
-});
-window.addEventListener('hashchange',()=>{const [k,a]=resolve(slugFromURL());if(k>=0)show(k,false,a);});
-let [k,a]=resolve(slugFromURL());if(k<0){try{[k,a]=resolve(localStorage.getItem('ee-dossier-slug')||'')}catch(e){}}show(k<0?0:k,false,a);
+function resolve(s){const g=slugs.indexOf(s);if(g>=0)return [g,0];for(let i=0;i<slugs.length;i++){const j=groups[slugs[i]].findIndex(x=>x[0]===s);if(j>=0)return [i,j];}return [-1,0];}
+function slugOf(i,j){return j?groups[slugs[i]][j][0]:slugs[i];}
+function urlFor(i,j){const s=slugOf(i,j);return usePath?'/'+((i||j)?s:''):'#'+s;}
+let cur=[0,0];
+function show(i,j,push){j=j||0;cur=[i,j];const subs=groups[slugs[i]];
+ slugs.forEach((g,a)=>groups[g].forEach((x,b)=>{const el=document.getElementById(x[0]);if(el)el.classList.toggle('on',a===i&&b===j);}));
+ btns.forEach((b,a)=>b.setAttribute('aria-pressed',a===i));
+ sub.innerHTML=subs.length>1?subs.map((x,b)=>'<button data-s="'+b+'" aria-pressed="'+(b===j)+'">'+x[1]+'</button>').join(''):'';
+ sub.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>show(cur[0],+b.dataset.s,true)));
+ try{history[push?'pushState':'replaceState']({i,j},'',urlFor(i,j));}catch(e){}
+ try{localStorage.setItem('ee-dossier-slug',slugOf(i,j))}catch(e){}
+ const t=subs.length>1?subs[j][1]+' · '+btns[i].textContent:btns[i].textContent;
+ document.title=((i||j)?t+' · ':'')+'Egypt Eclipse Project Dossier';window.scrollTo({top:0});}
+btns.forEach(b=>b.addEventListener('click',()=>show(+b.dataset.p,0,true)));
+window.addEventListener('popstate',()=>{const [i,j]=resolve(slugFromURL());show(i<0?0:i,j,false);});
+window.addEventListener('hashchange',()=>{const [i,j]=resolve(slugFromURL());if(i>=0)show(i,j,false);});
+let [i0,j0]=resolve(slugFromURL());if(i0<0){try{[i0,j0]=resolve(localStorage.getItem('ee-dossier-slug')||'')}catch(e){}}show(i0<0?0:i0,j0,false);
 </script><div class="lb" id="lb" hidden><button class="lbx" aria-label="Close">✕</button><button class="lbp" aria-label="Previous">‹</button><figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure><button class="lbn" aria-label="Next">›</button></div>
 <script>(function(){const lb=document.getElementById('lb'),li=document.getElementById('lbi'),lc=document.getElementById('lbc');let set=[],k=0;
 function capOf(im){const fc=im.nextElementSibling;if(fc&&fc.tagName==='FIGCAPTION'&&fc.querySelector('h3'))return fc.innerHTML;return '<p>'+(im.dataset.cap||im.alt||'')+'</p>';}

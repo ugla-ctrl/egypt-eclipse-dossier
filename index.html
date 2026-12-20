@@ -391,7 +391,31 @@ th{font-family:var(--label);font-weight:400!important;letter-spacing:.14em;text-
 .tc-brand .coverlab{margin-top:18px}
 .tc-cap{position:absolute;right:12%;bottom:2.2%;font-family:"Tenor Sans","Helvetica Neue",Arial,sans-serif;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:rgba(232,226,214,.45)}
 @media (max-width:760px){.tc-fig{width:100%}.tc-brand{bottom:6%}.tc-cap{right:8%}}
-</style><style>.subnav{display:flex;flex-wrap:wrap;gap:6px 26px;width:100%;justify-content:center;border-top:1px solid rgba(232,226,214,.14);padding-top:10px}.subnav:empty{display:none}.subnav button{background:none;border:0;border-bottom:2px solid transparent;color:#B9B1A2;font-family:var(--label);font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:4px 1px;cursor:pointer}.subnav button:hover{color:#E8E2D6}.subnav button[aria-pressed="true"]{color:#E8E2D6;border-bottom-color:#D6BE96}@media print{.subnav{display:none}}</style></head><body><style id="ee-gate-fx-css">
+</style><style>.subnav{display:flex;flex-wrap:wrap;gap:6px 26px;width:100%;justify-content:center;border-top:1px solid rgba(232,226,214,.14);padding-top:10px}.subnav:empty{display:none}.subnav button{background:none;border:0;border-bottom:2px solid transparent;color:#B9B1A2;font-family:var(--label);font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:4px 1px;cursor:pointer}.subnav button:hover{color:#E8E2D6}.subnav button[aria-pressed="true"]{color:#E8E2D6;border-bottom-color:#D6BE96}@media print{.subnav{display:none}}</style><style>
+.bx-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.bx-btn{display:inline-block;font-family:var(--label);font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:14px 22px;background:#E4BD82;color:#101113;text-decoration:none;border:1px solid #E4BD82}
+.bx-btn.ghost{background:transparent;color:#F4F0E8;border-color:rgba(244,240,232,.55)}
+.bx-btn:hover{filter:brightness(1.06)}
+.bx-ctanote{font-size:13.5px;opacity:.75;margin-top:10px}
+.mk .chart{width:100%;height:auto;display:block;margin:4px 0 6px}
+.mk .legend{font-size:13.5px;color:#4A463F;display:flex;gap:18px;flex-wrap:wrap;margin-bottom:8px}
+.mk .legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.mk .funnel{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:6px 0 10px}
+.mk .fstep{background:#26332F;color:#F4F0E8;padding:14px 14px 16px}
+.mk .fstep .n{font-family:"Instrument Serif",Georgia,serif;font-size:32px;line-height:1}
+.mk .fstep .l{font-family:var(--label);font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#E4BD82;margin-top:8px}
+.mk .fstep .s{font-size:13.5px;opacity:.85;margin-top:4px}
+.mk .shift{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:0;border-top:1px solid #d8cfbd}
+.mk .shift>div{padding:12px 14px 12px 0;border-bottom:1px solid #d8cfbd;font-size:15.5px}
+.mk .shift .was{color:#6d665a;text-decoration:line-through;text-decoration-color:rgba(128,80,44,.5)}
+.mk .shift .hd{font-family:var(--label);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#80502C;text-decoration:none}
+.mk .words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.mk .quote{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(28px,4.4vw,44px);line-height:1.08;color:#101113;margin:8px 0 10px;text-wrap:balance}
+.mk .qsub{font-size:18px;color:#26332F;margin:0 0 6px;text-wrap:pretty}
+.mk p,.mk li{text-wrap:pretty}
+@media (max-width:760px){.mk .funnel{grid-template-columns:repeat(2,minmax(0,1fr))}.mk .shift{grid-template-columns:1fr}.mk .shift .was{border-bottom:0;padding-bottom:0}.mk .words{grid-template-columns:1fr}}
+</style>
+</head><body><style id="ee-gate-fx-css">
 #pw-gate{position:fixed;inset:0;z-index:999999;display:flex;align-items:center;justify-content:center;background:#101113;padding:24px}
 html.pwg-unlocked #pw-gate{display:none}
 #pw-gate .pwg-card{width:440px;max-width:100%;background:transparent;border:1px solid rgba(232,226,214,.22);padding:52px 40px;text-align:center;position:relative;font-family:"EB Garamond",Georgia,serif;color:#E8E2D6}
@@ -1049,7 +1073,160 @@ html.pwg-unlocked #pw-gate{display:none}
   </ul>
  </div>
 </section>
-<section id="marketing" class="panel mk">
+<section id="growth" class="panel mk">
+ <div class="band" style="padding-bottom:4px"><div class="kick">Marketing · overview, 21 September to 19 December 2026</div></div>
+ <div class="band" style="padding-top:0">
+  <h2>How people find us, and what they do next</h2><hr class="rule">
+  <p class="lede" style="max-width:72ch">One view of the funnel, from ads and social to the site, sign-ups and orders. Figures come from the Egypt Eclipse Data Hub sheet (GA4, Meta, Google Ads, Instagram, Facebook and #egypt-sales), refreshed 20 December.</p>
+
+  <div class="funnel">
+   <div class="fstep"><div class="n">735k</div><div class="l">Ad impressions</div><div class="s">Meta, since 3 Sep</div></div>
+   <div class="fstep"><div class="n">51.5k</div><div class="l">Site sessions</div><div class="s">47k new visitors</div></div>
+   <div class="fstep"><div class="n">2,042</div><div class="l">GA4 key events</div><div class="s">Sign-ups and leads on the site</div></div>
+   <div class="fstep"><div class="n">247</div><div class="l">Checkouts started</div><div class="s">From Meta ads</div></div>
+   <div class="fstep"><div class="n">$333k</div><div class="l">Orders</div><div class="s">16 posted in #egypt-sales since 16 Oct</div></div>
+  </div>
+  <p class="fn">Each step comes from a different tool, so the counts don't divide into clean conversion rates. Checkouts started is Meta's own count, so it leaves out email and direct visitors.</p>
+
+  <h3>Week by week</h3>
+  <p class="sub">Traffic follows the sends and the ad budget. The 14 December week is the "More ways to join" broadcast. Orders are tracked from 16 October.</p>
+  <div style="overflow-x:auto;-webkit-overflow-scrolling:touch"><div style="min-width:560px"><svg class="chart" viewBox="0 0 660 386" role="img" aria-label="Weekly site sessions, ad spend and orders, September to December 2026"><text x="0" y="18" font-size="12" fill="#80502C" font-family="Tenor Sans,sans-serif" letter-spacing="1.5">SITE SESSIONS</text><line x1="0" x2="660" y1="94" y2="94" stroke="#cfc6b3"/><rect x="9.1" y="73.8" width="32.5" height="20.2" fill="#26332F"/><text x="25.4" y="69.8" font-size="10.5" text-anchor="middle" fill="#4A463F">2.7k</text><rect x="59.9" y="60.9" width="32.5" height="33.1" fill="#26332F"/><text x="76.2" y="56.9" font-size="10.5" text-anchor="middle" fill="#4A463F">4.4k</text><rect x="110.7" y="42.2" width="32.5" height="51.8" fill="#26332F"/><text x="126.9" y="38.2" font-size="10.5" text-anchor="middle" fill="#4A463F">7.0k</text><rect x="161.4" y="70.7" width="32.5" height="23.3" fill="#26332F"/><text x="177.7" y="66.7" font-size="10.5" text-anchor="middle" fill="#4A463F">3.1k</text><rect x="212.2" y="67.7" width="32.5" height="26.3" fill="#26332F"/><text x="228.5" y="63.7" font-size="10.5" text-anchor="middle" fill="#4A463F">3.5k</text><rect x="263.0" y="43.2" width="32.5" height="50.8" fill="#26332F"/><text x="279.2" y="39.2" font-size="10.5" text-anchor="middle" fill="#4A463F">6.8k</text><rect x="313.8" y="66.9" width="32.5" height="27.1" fill="#26332F"/><text x="330.0" y="62.9" font-size="10.5" text-anchor="middle" fill="#4A463F">3.6k</text><rect x="364.5" y="70.4" width="32.5" height="23.6" fill="#26332F"/><text x="380.8" y="66.4" font-size="10.5" text-anchor="middle" fill="#4A463F">3.2k</text><rect x="415.3" y="75.1" width="32.5" height="18.9" fill="#26332F"/><text x="431.5" y="71.1" font-size="10.5" text-anchor="middle" fill="#4A463F">2.5k</text><rect x="466.1" y="82.3" width="32.5" height="11.7" fill="#26332F"/><text x="482.3" y="78.3" font-size="10.5" text-anchor="middle" fill="#4A463F">1.6k</text><rect x="516.8" y="75.3" width="32.5" height="18.7" fill="#26332F"/><text x="533.1" y="71.3" font-size="10.5" text-anchor="middle" fill="#4A463F">2.5k</text><rect x="567.6" y="71.9" width="32.5" height="22.1" fill="#26332F"/><text x="583.8" y="67.9" font-size="10.5" text-anchor="middle" fill="#4A463F">3.0k</text><rect x="618.4" y="38.0" width="32.5" height="56.0" fill="#26332F"/><text x="634.6" y="34.0" font-size="10.5" text-anchor="middle" fill="#4A463F">7.5k</text><text x="0" y="138" font-size="12" fill="#80502C" font-family="Tenor Sans,sans-serif" letter-spacing="1.5">AD SPEND, META AND GOOGLE</text><line x1="0" x2="660" y1="214" y2="214" stroke="#cfc6b3"/><rect x="9.1" y="183.6" width="32.5" height="30.4" fill="#E4BD82"/><text x="25.4" y="179.6" font-size="10.5" text-anchor="middle" fill="#4A463F">$662</text><rect x="59.9" y="158.0" width="32.5" height="56.0" fill="#E4BD82"/><text x="76.2" y="154.0" font-size="10.5" text-anchor="middle" fill="#4A463F">$1.2k</text><rect x="110.7" y="164.7" width="32.5" height="49.3" fill="#E4BD82"/><text x="126.9" y="160.7" font-size="10.5" text-anchor="middle" fill="#4A463F">$1.1k</text><rect x="161.4" y="161.2" width="32.5" height="52.8" fill="#E4BD82"/><text x="177.7" y="157.2" font-size="10.5" text-anchor="middle" fill="#4A463F">$1.2k</text><rect x="212.2" y="167.6" width="32.5" height="46.4" fill="#E4BD82"/><text x="228.5" y="163.6" font-size="10.5" text-anchor="middle" fill="#4A463F">$1.0k</text><rect x="263.0" y="175.0" width="32.5" height="39.0" fill="#E4BD82"/><text x="279.2" y="171.0" font-size="10.5" text-anchor="middle" fill="#4A463F">$850</text><rect x="313.8" y="165.6" width="32.5" height="48.4" fill="#E4BD82"/><text x="330.0" y="161.6" font-size="10.5" text-anchor="middle" fill="#4A463F">$1.1k</text><rect x="364.5" y="173.8" width="32.5" height="40.2" fill="#E4BD82"/><text x="380.8" y="169.8" font-size="10.5" text-anchor="middle" fill="#4A463F">$876</text><rect x="415.3" y="174.7" width="32.5" height="39.3" fill="#E4BD82"/><text x="431.5" y="170.7" font-size="10.5" text-anchor="middle" fill="#4A463F">$857</text><rect x="466.1" y="192.9" width="32.5" height="21.1" fill="#E4BD82"/><text x="482.3" y="188.9" font-size="10.5" text-anchor="middle" fill="#4A463F">$461</text><rect x="516.8" y="209.2" width="32.5" height="4.8" fill="#E4BD82"/><text x="533.1" y="205.2" font-size="10.5" text-anchor="middle" fill="#4A463F">$104</text><rect x="567.6" y="198.8" width="32.5" height="15.2" fill="#E4BD82"/><text x="583.8" y="194.8" font-size="10.5" text-anchor="middle" fill="#4A463F">$332</text><rect x="618.4" y="203.5" width="32.5" height="10.5" fill="#E4BD82"/><text x="634.6" y="199.5" font-size="10.5" text-anchor="middle" fill="#4A463F">$228</text><text x="0" y="258" font-size="12" fill="#80502C" font-family="Tenor Sans,sans-serif" letter-spacing="1.5">ORDERS IN #EGYPT-SALES</text><line x1="0" x2="660" y1="334" y2="334" stroke="#cfc6b3"/><text x="25.4" y="330" font-size="10" text-anchor="middle" fill="#9a9284">–</text><text x="76.2" y="330" font-size="10" text-anchor="middle" fill="#9a9284">–</text><text x="126.9" y="330" font-size="10" text-anchor="middle" fill="#9a9284">–</text><rect x="161.4" y="278.0" width="32.5" height="56.0" fill="#80502C"/><text x="177.7" y="274.0" font-size="10.5" text-anchor="middle" fill="#4A463F">$94k</text><rect x="212.2" y="319.4" width="32.5" height="14.6" fill="#80502C"/><text x="228.5" y="315.4" font-size="10.5" text-anchor="middle" fill="#4A463F">$24k</text><rect x="263.0" y="327.1" width="32.5" height="6.9" fill="#80502C"/><text x="279.2" y="323.1" font-size="10.5" text-anchor="middle" fill="#4A463F">$12k</text><rect x="313.8" y="334.0" width="32.5" height="0.5" fill="#80502C"/><text x="330.0" y="330.0" font-size="10.5" text-anchor="middle" fill="#4A463F">0</text><rect x="364.5" y="333.5" width="32.5" height="0.5" fill="#80502C"/><text x="380.8" y="329.5" font-size="10.5" text-anchor="middle" fill="#4A463F">$1k</text><rect x="415.3" y="304.5" width="32.5" height="29.5" fill="#80502C"/><text x="431.5" y="300.5" font-size="10.5" text-anchor="middle" fill="#4A463F">$50k</text><rect x="466.1" y="307.8" width="32.5" height="26.2" fill="#80502C"/><text x="482.3" y="303.8" font-size="10.5" text-anchor="middle" fill="#4A463F">$44k</text><rect x="516.8" y="296.8" width="32.5" height="37.2" fill="#80502C"/><text x="533.1" y="292.8" font-size="10.5" text-anchor="middle" fill="#4A463F">$63k</text><rect x="567.6" y="324.2" width="32.5" height="9.8" fill="#80502C"/><text x="583.8" y="320.2" font-size="10.5" text-anchor="middle" fill="#4A463F">$16k</text><rect x="618.4" y="316.6" width="32.5" height="17.4" fill="#80502C"/><text x="634.6" y="312.6" font-size="10.5" text-anchor="middle" fill="#4A463F">$29k</text><text x="25.4" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">21 Sep</text><text x="76.2" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">28 Sep</text><text x="126.9" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">5 Oct</text><text x="177.7" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">12 Oct</text><text x="228.5" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">19 Oct</text><text x="279.2" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">26 Oct</text><text x="330.0" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">2 Nov</text><text x="380.8" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">9 Nov</text><text x="431.5" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">16 Nov</text><text x="482.3" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">23 Nov</text><text x="533.1" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">30 Nov</text><text x="583.8" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">7 Dec</text><text x="634.6" y="350" font-size="10.5" text-anchor="middle" fill="#4A463F">14 Dec</text></svg></div></div>
+
+  <h3>What the numbers say</h3>
+  <ul class="list">
+   <li><b>Paid social brings the sign-ups.</b> Meta ads drove 13,041 sessions and 958 key events, almost half of all sign-ups. Instagram, organic and its link-in-bio, added another 522.</li>
+   <li><b>Ads have mostly been off since late November.</b> Meta spend fell from $3,658 in October to $479 so far in December, and Google Ads stopped on 12 December. In the last 30 days, sessions are down 10% and key events down 22% against the 30 days before.</li>
+   <li><b>Email brings visits, not sign-ups.</b> About 12,000 sessions came from email, but almost no key events, because these people are already on the list. Email's job is to move them to /book.</li>
+   <li><b>Partners close the big orders.</b> 8 of the 16 traced orders, $236k of $333k, came through partners (Drew &amp; Nick, Path of Totality, private offers and applications). 6 orders worth $81k have no traced source yet.</li>
+   <li><b>Google Ads didn't pay back.</b> $1,577 bought 1,252 clicks and 2 recorded conversions.</li>
+  </ul>
+
+  <h3>Where else to look</h3>
+  <ul class="list">
+   <li><b>Sales and deals:</b> IMXP HQ, imxp-hq.vercel.app/e/egypt/overview</li>
+   <li><b>Raw data:</b> Egypt Eclipse Data Hub sheet, refreshed daily from GA4, Meta, Google Ads, Instagram, Facebook and #egypt-sales</li>
+   <li><b>Email detail:</b> the Email tab here, from Customer.io</li>
+  </ul>
+  <p class="fn">GA4 key event tracking shows gaps in mid October and early December, so those weeks undercount sign-ups.</p>
+ </div>
+</section>
+<section id="positioning" class="panel mk">
+ <div class="band" style="padding-bottom:4px"><div class="kick">Marketing · positioning and messaging, December 2026</div></div>
+ <div class="band" style="padding-top:0">
+  <h2>How we talk about Egypt Eclipse now</h2><hr class="rule">
+  <p class="lede" style="max-width:72ch">What changed in our positioning over November and December, across the website, email and sales. Use this page when writing anything public: posts, emails, partner notes, site copy.</p>
+
+  <h3>The core message</h3>
+  <p class="quote">A journey through Egypt to the Eclipse over Luxor.</p>
+  <p class="qsub">See the longest totality left this century, over the ancient temples of Luxor.</p>
+  <p class="sub"><b>Dates and place, always in this form:</b> July 30 to August 9, 2027 · Luxor, the Nile, and Giza</p>
+
+  <h3>The journey in three steps</h3>
+  <div class="flows">
+   <div class="fl"><b>1. The Nile or Luxor</b><div class="t">Seven nights sailing Aswan to Luxor and back, or a stay on Luxor's West Bank at the Marsam or the Omda.</div></div>
+   <div class="fl"><b>2. The Eclipse Gathering</b><div class="t">Everyone together in Luxor, 1 to 3 August: the New Moon opening, totality on 2 August (6m 23s), and the farewell.</div></div>
+   <div class="fl"><b>3. Cairo, the Pyramids &amp; Sphinx</b><div class="t">Optional extension to 9 August, ending with the Lion's Gate Celebration on 8 August. The flight to Cairo is included from Luxor and Aswan.</div></div>
+   <div class="fl"><b>The people</b><div class="t">Contributors in music, ceremony, wellness, science and ideas, introduced by name and photo. The full First Contact lineup goes out on 14 January, 200 days before totality.</div></div>
+  </div>
+
+  <h3>What shifted</h3>
+  <p class="sub">The thinking behind each change is in the 3 December strategy call (Mitch, Erica, Joshua) and the team's copy decisions since.</p>
+  <div class="shift">
+   <div class="hd">Before</div><div class="hd">Now</div>
+   <div class="was">Selling a specific boat</div><div><b>Selling the people and the experience.</b> Lead with contributors, ambassadors and curated groups. Buyers care more about who's there, their room type and the days in Luxor than the vessel.</div>
+   <div class="was">"Jaz Celebrity", named boats</div><div><b>"Path of Totality"</b>, a private, invite-only boat, with no vessel named publicly. The public cruise is "On the Nile".</div>
+   <div class="was">"Pathways"</div><div><b>"The Stays":</b> On the Nile (from $9,999), In Luxor (from $5,800), The Gathering only ($999), Cairo and Giza (from $3,333, optional).</div>
+   <div class="was">$12,500 upfront</div><div><b>Reserve with a $999 deposit</b>, then pay in installments (all due by 1 March 2027) or save 5% by paying in full.</div>
+   <div class="was">A hard 15 December price rise</div><div><b>"Prices rise soon"</b>, with no date.</div>
+   <div class="was">Place counts, "up to 162 places"</div><div><b>Scarcity in words only:</b> "Extremely limited", "Every stay is capped". Numbers let partners and buyers work out what's unsold.</div>
+   <div class="was">"Luxor Immersion", "the week", "three days"</div><div><b>The full journey, July 30 to August 9.</b> No "immersion" names.</div>
+   <div class="was">Customer.io emails signed by Mitch</div><div><b>Emails signed by the team</b> from marhaba@. Personal notes from Mitch come from his own inbox.</div>
+   <div class="was">Two Egypt trips that look alike</div><div><b>One clear offer.</b> We're bringing our trip and Insider Expeditions' closer together so buyers aren't confused.</div>
+  </div>
+
+  <h3>Words</h3>
+  <div class="words">
+   <div class="fl"><b>Use</b><ul class="list" style="margin:6px 0 0">
+    <li>The longest remaining totality of this century</li>
+    <li>Sail the Nile or stay in Luxor</li>
+    <li>The Eclipse Gathering, the Lion's Gate Celebration</li>
+    <li>Stays, Seekers, contributors, Voyagers</li>
+    <li>Ancient sites, local knowledge · Music, ideas and practice</li>
+   </ul></div>
+   <div class="fl"><b>Avoid</b><ul class="list" style="margin:6px 0 0">
+    <li>Pathway, Immersion, Celebrity, Jaz</li>
+    <li>Place counts or capacity figures</li>
+    <li>Specific deadlines for price changes</li>
+    <li>"The week", "three days"</li>
+    <li>Hot-air balloons as included (they're an optional extra)</li>
+   </ul></div>
+  </div>
+
+  <h3>Internal only, for now</h3>
+  <ul class="list">
+   <li><b>The night at Karnak on 1 August</b> is the plan, but can't be promised publicly until approvals come through (expected about February).</li>
+   <li><b>Ambassador and referral codes</b> stay off public share tiles and public materials. Everyone sharing gets the same kit.</li>
+   <li><b>Room photos</b> aren't used in emails.</li>
+  </ul>
+
+  <h3>Where it shows up</h3>
+  <ul class="list">
+   <li><b>Website:</b> egypteclipse.com, with the hero, journey steps, Stays and People sections above.</li>
+   <li><b>Email:</b> First Contact (10 Dec) and More ways to join (17 Dec), plus Welcome 2.0. See the Email tab.</li>
+   <li><b>Partners:</b> the Partnership Invitation, linked from the Partnerships tab.</li>
+   <li><b>Next:</b> the full contributor lineup on 14 January.</li>
+  </ul>
+ </div>
+</section>
+
+<section id="social" class="panel mk">
+ <div class="band" style="padding-bottom:4px"><div class="kick">Marketing · paid and social, to 19 December 2026</div></div>
+ <div class="band" style="padding-top:0">
+  <h2>Ads, Instagram and traffic sources</h2><hr class="rule">
+  <div class="kpis">
+   <div class="kpi"><div class="n">$9,602</div><div class="l">Meta spend</div><div class="s">3 Sep to 16 Dec</div></div>
+   <div class="kpi"><div class="n">1,799</div><div class="l">Meta leads</div><div class="s">$5.34 each</div></div>
+   <div class="kpi"><div class="n">642k</div><div class="l">Instagram views</div><div class="s">September to December</div></div>
+   <div class="kpi"><div class="n">198</div><div class="l">Facebook followers</div><div class="s">Up from 114 on 1 Sep</div></div>
+  </div>
+
+  <h3>Meta ads by month</h3>
+  <div class="tablewrap"><table class="it-t"><thead><tr><th>Month</th><th class="num">Spend</th><th class="num">Impressions</th><th class="num">Link clicks</th><th class="num">Leads</th><th class="num">Cost per lead</th></tr></thead><tbody>
+   <tr><td>September</td><td class="num">$2,495</td><td class="num">202,988</td><td class="num">8,138</td><td class="num">279</td><td class="num">$8.94</td></tr>
+   <tr><td>October</td><td class="num">$3,658</td><td class="num">306,589</td><td class="num">10,407</td><td class="num">1,045</td><td class="num">$3.50</td></tr>
+   <tr><td>November</td><td class="num">$2,970</td><td class="num">205,278</td><td class="num">5,655</td><td class="num">453</td><td class="num">$6.56</td></tr>
+   <tr><td>December, to 16th</td><td class="num">$479</td><td class="num">20,332</td><td class="num">691</td><td class="num">22</td><td class="num">$21.79</td></tr>
+   <tr><td><b>Total</b></td><td class="num"><b>$9,602</b></td><td class="num"><b>735,187</b></td><td class="num"><b>24,891</b></td><td class="num"><b>1,799</b></td><td class="num"><b>$5.34</b></td></tr>
+  </tbody></table></div>
+  <p class="fn">Meta also counted 247 checkouts started and 19 purchases worth $5,786, all in October. December spend has gone to boosting single posts, such as Lion's Gate at the Pyramids, rather than lead campaigns.</p>
+
+  <h3>Google Ads</h3>
+  <p class="sub">29 September to 12 December: $1,577 spent, 18,442 impressions, 1,252 clicks at $1.26 each, and 2 recorded conversions. Paused since 12 December.</p>
+
+  <h3>Instagram, by month</h3>
+  <div class="tablewrap"><table class="it-t"><thead><tr><th>Month</th><th class="num">Views</th><th class="num">Profile visits</th></tr></thead><tbody>
+   <tr><td>September</td><td class="num">229,302</td><td class="num">2,778</td></tr>
+   <tr><td>October</td><td class="num">194,549</td><td class="num">5,341</td></tr>
+   <tr><td>November</td><td class="num">159,883</td><td class="num">1,384</td></tr>
+   <tr><td>December, to 19th</td><td class="num">57,782</td><td class="num">1,006</td></tr>
+  </tbody></table></div>
+  <p class="fn">19 December alone had 10,132 views, the biggest day since October.</p>
+
+  <h3>Where site visits come from</h3>
+  <div class="tablewrap"><table class="it-t"><thead><tr><th>Source</th><th class="num">Sessions</th><th class="num">Key events</th></tr></thead><tbody>
+   <tr><td>Direct</td><td class="num">14,649</td><td class="num">317</td></tr>
+   <tr><td>Meta ads</td><td class="num">18,043</td><td class="num">971</td></tr>
+   <tr><td>Email (Customer.io, Iceland list, IMXP)</td><td class="num">about 12,000</td><td class="num">16</td></tr>
+   <tr><td>Instagram, organic and link in bio</td><td class="num">1,826</td><td class="num">522</td></tr>
+   <tr><td>Google Ads</td><td class="num">1,352</td><td class="num">7</td></tr>
+   <tr><td>Google search</td><td class="num">426</td><td class="num">24</td></tr>
+   <tr><td>Ambassador and contributor links (isis, jackie, ZIVA and others)</td><td class="num">under 1,000</td><td class="num">about 80</td></tr>
+  </tbody></table></div>
+  <p class="fn">Source: GA4, 21 September to 19 December. Meta ads combines the meta, fb and ig paid tags. Instagram's organic visitors convert best by far: about 29% of sessions end in a key event, against 5% from Meta ads.</p>
+ </div>
+</section>
+
+<section id="email" class="panel mk">
  <style>
  .mk .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:6px 0 26px}
  .mk .kpi{background:#F4F0E8;border-top:3px solid #26332F;padding:14px 16px}
@@ -1262,6 +1439,9 @@ html.pwg-unlocked #pw-gate{display:none}
   <h1 class="bx-h1">A place in the story.</h1>
   <p class="bx-lede">We invite a small circle of partners to help shape the Egypt Eclipse experience. This tab holds everything behind the Partnership Invitation: the offer, the levels, what each includes, the proof, and the decisions still open.</p>
   <div class="bx-meta"><span>Luxor, the Nile and Giza</span><span>30 July to 9 August 2027</span><span>Source: Partnership Invitation, October 2026</span></div>
+  <div class="bx-ctas"><a class="bx-btn" href="https://drive.google.com/file/d/1YKpNsivFK4vjL4jHp2clfJhy4gFwaM5f/view" target="_blank" rel="noopener">Open the Partnership Invitation</a><a class="bx-btn ghost" href="https://drive.google.com/file/d/1O4GxHyswWJ9Vp3n04XL4M2_nm1RO8ag_/view" target="_blank" rel="noopener">Iceland Eclipse track record deck</a></div>
+  <p class="bx-ctanote">PDFs in Drive, viewable by anyone with the link. The invitation is the 9 December version.</p>
+
  </div>
 
  <div class="bx-pg lime">
@@ -1570,7 +1750,7 @@ document.getElementById(&quot;btnCopy&quot;).onclick=async()=&gt;{const b=docume
  </section>
 
 <script>
-const groups={"overview": [["overview", "Overview"], ["key", "Key"], ["timeline", "Timeline"]], "journey": [["itinerary", "Itinerary"], ["experience", "Experience"], ["program", "Program"]], "stays": [["pathways", "Stays"], ["inventory", "Inventory"]], "lineup": [["lineup", "Lineup"]], "marketing": [["marketing", "Email"], ["content", "Content"], ["brand", "Brand"]], "partnerships": [["partnerships", "Partnerships"]], "team": [["team", "Team"]]},slugs=Object.keys(groups),btns=slugs.map(s=>document.querySelector('.nav button[data-slug="'+s+'"]')),sub=document.getElementById('subnav');
+const groups={"overview": [["overview", "Overview"], ["key", "Key"], ["timeline", "Timeline"]], "journey": [["itinerary", "Itinerary"], ["experience", "Experience"], ["program", "Program"]], "stays": [["pathways", "Stays"], ["inventory", "Inventory"]], "lineup": [["lineup", "Lineup"]], "marketing":[["growth","Overview"],["positioning","Positioning"],["email","Email"],["social","Paid & social"],["content","Content"],["brand","Brand"]], "partnerships": [["partnerships", "Partnerships"]], "team": [["team", "Team"]]},slugs=Object.keys(groups),btns=slugs.map(s=>document.querySelector('.nav button[data-slug="'+s+'"]')),sub=document.getElementById('subnav');
 const usePath=/(^|\.)egypt-eclipse\.com$/.test(location.hostname);
 function slugFromURL(){let s=(location.hash||'').replace('#','').toLowerCase();if(!s&&usePath){s=location.pathname.replace(/^\/+|\/+$/g,'').split('/')[0].toLowerCase();}return s;}
 function resolve(s){const g=slugs.indexOf(s);if(g>=0)return [g,0];for(let i=0;i<slugs.length;i++){const j=groups[slugs[i]].findIndex(x=>x[0]===s);if(j>=0)return [i,j];}return [-1,0];}
